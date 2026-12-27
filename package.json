@@ -1,0 +1,19 @@
+{
+  "name": "trio-chat",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Локальный чат на троих: ты, Claude и GPT. Работает на подписках, без API-ключей.",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "login": "node bin/login.js",
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/claude-code": "2.1.358",
+    "@highlightjs/cdn-assets": "^11.9.0",
+    "@openai/codex": "0.180.0",
+    "dompurify": "^3.1.0",
+    "marked": "^15.0.0"
+  }
+}
